@@ -1,0 +1,8 @@
+This repository (go-stopwatch) is licensed under the MIT License.
+
+Third-party dependencies: None at runtime. This project currently depends only on the Go standard library.
+
+Developer tooling used locally (not distributed):
+- gopls, dlv, staticcheck, golangci-lint — these are development tools and are not vendored or redistributed with the code.
+
+If third-party Go modules are added in the future, include their license texts under `THIRD_PARTY_LICENSES/` and keep this NOTICE updated.
