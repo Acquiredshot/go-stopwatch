@@ -1,0 +1,25 @@
+# Go Stopwatch (Terminal)
+
+A simple terminal stopwatch with start/stop/lap/reset commands to practice time handling and clean struct design.
+
+## Run
+
+```bash
+cd stopwatch
+go mod init stopwatch
+go run .
+```
+Then type commands: `start`, `lap`, `stop`, `reset`, `status`, `quit`.
+
+## Test
+
+```bash
+cd stopwatch
+go test ./...
+```
+
+## Design
+
+- `Stopwatch` encapsulates timing state and exposes `Start()`, `Stop()`, `Reset()`, `Lap()`, `Elapsed()`.
+- `SetNow(func() time.Time)` lets tests control time deterministically.
+- `FormatDuration(time.Duration)` prints `mm:ss.mmm`.
