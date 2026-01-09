@@ -23,3 +23,7 @@ go test ./...
 - `Stopwatch` encapsulates timing state and exposes `Start()`, `Stop()`, `Reset()`, `Lap()`, `Elapsed()`.
 - `SetNow(func() time.Time)` lets tests control time deterministically.
 - `FormatDuration(time.Duration)` prints `mm:ss.mmm`.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
