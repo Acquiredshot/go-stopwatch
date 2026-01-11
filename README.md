@@ -29,3 +29,7 @@ go test ./...
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 See [NOTICE](NOTICE) for information about dependencies and licensing.
+
+## CI
+
+This repository runs a license audit on every push and PR via GitHub Actions. See [/.github/workflows/license-check.yml](.github/workflows/license-check.yml).
